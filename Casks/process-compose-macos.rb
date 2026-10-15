@@ -7,7 +7,7 @@ cask "process-compose-macos" do
   desc "macOS window onto a process-compose dev stack"
   homepage "https://github.com/thalesfp/process-compose-macos"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: ">= :sequoia"
 
   app "Process Compose.app"
 
