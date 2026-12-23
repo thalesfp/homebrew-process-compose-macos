@@ -1,6 +1,6 @@
 cask "process-compose-macos" do
-  version "0.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000"
+  version "0.2.1"
+  sha256 "5e249b6711f905c44dc7047270595dfa044a93640191145d1a485fa33a536543"
 
   url "https://github.com/thalesfp/process-compose-macos/releases/download/v#{version}/process-compose-macos-#{version}.dmg"
   name "Process Compose"
